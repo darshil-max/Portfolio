@@ -15,5 +15,15 @@ function ScrollManager() {
 }
 
 export default function App() {
-  return <><ScrollManager /><Header /><Routes><Route path="/" element={<Home />} /><Route path="/projects/:slug" element={<CaseStudy />} /><Route path="/playground/:slug" element={<PlaygroundDetail />} /><Route path="*" element={<CaseStudy />} /></Routes><Footer /></>;
+  return <>
+  <ScrollManager />
+  <Header />
+  <Routes>
+    <Route path="/" element={<Home />} />
+    <Route path="/projects/:slug" element={<CaseStudy />} />
+    <Route path="/playground/:slug" element={<PlaygroundDetail />} />
+    <Route path="*" element={<CaseStudy />} />
+  </Routes>
+  <Footer />
+  </>;
 }

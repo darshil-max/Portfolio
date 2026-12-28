@@ -77,8 +77,8 @@ export const projects = [
     accent: 'lime',
     mark: 'SS',
     cover: '/images/sportsync/sportsync-design.jpeg',
-    tags: ['React', 'MongoDB', 'Razorpay', 'OTP verification'],
-    role: 'Product concept, UI/UX, full-stack development',
+    tags: ['php', 'phpmyadmin', 'Razorpay', 'OTP verification'],
+    role: 'Booking concept, UI/UX, full-stack development',
     challenge: 'Sports venue bookings involve several moving parts: time slots, payments, confirmation, and communication between players and venue operators.',
     approach: 'SportSync brings booking and venue operations into a connected platform. Players can make bookings and payments, while administrators and vendors can manage availability and booking activity.',
     outcome: 'A booking platform concept with payment, verification, notifications, vendor communication, and management workflows.',
@@ -90,7 +90,7 @@ export const projects = [
 export const skills = [
   { group: 'Frontend', items: ['React', 'JavaScript', 'HTML', 'CSS', 'Bootstrap', 'Tailwind CSS'] },
   { group: 'Backend & data', items: ['PHP', 'Node.js', 'MongoDB', 'MySQL'] },
-  { group: 'Languages', items: ['C#', 'C++', 'Kotlin'] },
+  { group: 'Languages', items: ['C#', 'C++', '.Net', 'Kotlin'] },
   { group: 'Design', items: ['Figma', 'UI design', 'Prototyping'] },
 ];
 
